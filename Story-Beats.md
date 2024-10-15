@@ -1,19 +1,25 @@
 # PLOT
-MorkMSX has obtained a powerful artifact (the Dodonpachi Campaign Ver PCB). Legends say that upon 2-ALLing this rare game, any wish in your heart will be granted. Therefore, MorkMSX works tirelessly to grind this 2-ALL. His efforts are distorting the landscape and community, dragging in unlikely members all around. Enemies must put aside differences to team up and discover why they are in this world, and grab that 2-ALL for themselves.
+MorkMSX has obtained a powerful artifact (the Dodonpachi Campaign Ver(CV) PCB). Legends say that upon 2-ALLing this rare game, any wish in your heart will be granted. Therefore, MorkMSX works tirelessly to grind this 2-ALL. His efforts are distorting the landscape and community, dragging in unlikely members all around. Enemies must put aside differences to team up and discover why they are in this world, and grab that 2-ALL for themselves.
 
 ## Outline
 ### Stage 1
-> CatPat - no relation to main plot
+**BOSS:** CatPat
+
+Will always open with the lines, "The names CATPAT! Fake Interest in Retrospect". Has a very smug and arrogant demeanor because he thinks Wikipedia is all it takes to be a YouTube essayist. The heroes know this guy is a shmup grifter. 
 
 ### Stage 2
-> Aktane - no relation to main plot
+**BOSS:** Aktane
+
+An infamous shmup "influencer" that has distaste for the Border, Magic, and Scarlet team. He might have some interest in the Ghost team given their type. 
 
 ### **Stage 3**
-> ec2151 - 
+**BOSS:** ec2151
+
+The plot of the game now starts to ravel. The heroes run into ec2151 who has been doing some "nooticing" about the recent landscapes. However, he is very mysterious in how he reveals information. He knows that Mork has the CV PCB and is trying to 2-ALL, but either out of respect or simply to troll, vaguely lets out information. Quotes Morkism's like "hah" and also says a lot of "vulgarisms" like "Radiant Shittercunt" or "GayCrisis". 
+
 
 ### **Stage 4A**
-> PL1
-> PL2
+
 
 ### **Stage 4B**
 > PL3
