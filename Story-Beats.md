@@ -103,3 +103,6 @@ Ric and Enjimmy are shmup exiles roaming the lands trying to find a new home. Ri
 *Enjimmy* is a supportive, idealistic, but frail character. He wonders why he is tired after not drinking water after a couple of days. A newcomer, NGMI teams up with Ric to banter and meme about the old community based on stories from Ric. However, Enjimmy has realized Ric can definitely be a schizo about some things and doesn't think there is a "shmup gang" conspiracy. He will also spat about Ric's fake apathy towards shmups, and disagrees with his grand wish of sealing the DDP CV PCB. Regardless, he will still banter with Ric, seeing how Ric may not see the difference.
 
 Enjimmy's wish would be to take back his homeland. 
+
+## Shar and Animegirl
+TBD
