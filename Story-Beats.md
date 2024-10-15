@@ -10,7 +10,7 @@ Will always open with the lines, "The names CATPAT! Fake Interest in Retrospect"
 ### Stage 2
 **BOSS:** Aktane
 
-An infamous shmup "influencer" that has distaste for the Border, Magic, and Scarlet team. He might have some interest in the Ghost team given their type. 
+An infamous shmup "influencer" that has distaste for the Border, Magic, and Scarlet team. He might have some interest in the Ghost team given their type. (Good morny!) 
 
 ### **Stage 3**
 **BOSS:** ec2151
