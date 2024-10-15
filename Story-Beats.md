@@ -44,7 +44,7 @@ When fighting Border Team (Baf&Rezardi)
 
 
 ### **Stage 5**
-What could Tewi be? A mod from STG Rev?
+What could Tewi be? A mod from STG Rev? Skalt?
 
 **BOSS:** Charlene
 [will need help with this] - Charlene is the gatekeeper to the inner sanctums of the Shmup Slam AirBnB. It is here where the heroes are revealed that Mork's "magical" item is the DDP CV PCB and is actively playing. Having been given orders from BogHog to protect the house while Mork attempts his 2-ALLs, she dutifully performs this task. Using her Discord Mod powers to manipulate space, she proves to be a gimmicky yet tough opponent to our heroes.
