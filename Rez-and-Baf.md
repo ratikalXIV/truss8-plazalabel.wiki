@@ -1,1 +1,1 @@
-- [ ] Stage 1
+- [x] Stage 1
