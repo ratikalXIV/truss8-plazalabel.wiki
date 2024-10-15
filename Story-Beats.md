@@ -17,19 +17,37 @@ An infamous shmup "influencer" that has distaste for the Border, Magic, and Scar
 
 The plot of the game now starts to ravel. The heroes run into ec2151 who has been doing some "nooticing" about the recent landscapes. However, he is very mysterious in how he reveals information. He knows that Mork has the CV PCB and is trying to 2-ALL, but either out of respect or simply to troll, vaguely lets out information. Quotes Morkism's like "hah" and also says a lot of "vulgarisms" like "Radiant Shittercunt" or "GayCrisis". 
 
+### Stage 4 (GENERAL)
+
+At this point, the heroes did grab the hints that this has something to do with Mork and some "magical" item that can grant wishes. It explains why they are in this situation, but are still searching for answers. It is where they run into their rival team that knows more about the situation, and they themselves are trying to chase Mork. The rival team does know that if Mork 2-ALL's on the DDP CV PCB, a wish can be granted. They want to stop this so they can have their own wish granted. However, they do not let the heroes onto this information. Instead, they make snide remarks about it. Jheng, for example, could probably say it out right but no one believes him cause it's so ridiculous. 
+
+After a brief fight, the rivals flee closer to the Shmup Slam AirBnb. The heroes catch up and the fight continues. Once the rivals are defeated, they reveal where the Shmup Slam AirBnB is. Some of them may curse their inability to even play STGs. 
+
 
 ### **Stage 4A**
+**NOTE:** How should we handle dialogue between the two characters? If we could figure out a way to swap portraits but keep text, that would work. Otherwise, how would we be able to distinguish who on the rival team is talking?
 
+**BOSS:** Baf w/ Rezardi
+
+When fighting Magic team (CPS&Jheng):
+
+When fighting 
 
 ### **Stage 4B**
-> PL3
-> PL4
+**NOTE:** How should we handle dialogue between the two characters? If we could figure out a way to swap portraits but keep text, that would work. Otherwise, how would we be able to distinguish who on the rival team is talking?
+
+**BOSS:** CPS w/ Jheng
+
+
+
+When fighting Border Team (Baf&Rezardi)
+
 
 ### **Stage 5**
 What could Tewi be? A mod from STG Rev?
 
 **BOSS:** Charlene
-[will need help with this] - Charlene is the gatekeeper to the inner sanctums of the Shmup Slam AirBnB. Having been given orders from BogHog to protect the house while Mork attempts his 2-ALLs, she dutifully performs this task. Using her Discord Mod powers to manipulate space, she proves to be a gimmicky yet tough opponent to our heroes.
+[will need help with this] - Charlene is the gatekeeper to the inner sanctums of the Shmup Slam AirBnB. It is here where the heroes are revealed that Mork's "magical" item is the DDP CV PCB and is actively playing. Having been given orders from BogHog to protect the house while Mork attempts his 2-ALLs, she dutifully performs this task. Using her Discord Mod powers to manipulate space, she proves to be a gimmicky yet tough opponent to our heroes.
 > Should we mention trans?
 > Part of Shmup Gang
 > 
