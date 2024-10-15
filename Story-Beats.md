@@ -81,5 +81,14 @@ A team consisting of Baf and Rezardi. Completely at odds with each other, they a
 **Baf**, while seemingly disinterested, really enjoys the fact he is in the world of Touhou. However, Baf is very insecure about himself and often makes little lies constantly. He gets very flustered whenever he is called out, or when the target of banter. Rezardi uses both of these facts to badger Baf. Surprisingly, Baf has no desires for the PCB. Instead, he wants to milk Mork to get him to talk about Magic Sword.
 
 
-##
+## ToaMilkPower Team
+The unlikely duo of CPS and Jheng, the ESL bros. While they never interacted much in the past, this strange world has forced the two to stand together. This dynamic is CPS as the Mentor and Jheng as the apprentice. The craft is "milking", the act of getting attention.
+
+
+**CPS** is a funnily voiced milking veteran. He is extremely jacked, wears sunglasses, and is only using 1% of his power. Magic Spark is 2% power. Being a veteran milker, he is more soft-spoken yet efficient. His broken English would translate into text. Plays "easy" shmups and games for "social credit", therefore caring about his reputation. (we will need to find more CPS quotes, help me Wabby). His great wish would be to get more even more milk/attention from his peers AND/OR get a translation of his favorite game Tokimeki Memorial.
+
+
+**Jheng** is a young novice milker, following CPS to learn from the master. He is constantly speaking in large walls (that may be hard to put into the game with a limit of 4 `16;` lines). He repeats the phrases "in general", "honestly", "sorry" and "toapower". Very excitable and means well, but will babble on about random things when given the opprotunity. Has a rivalry with Shar and Animegirl. He really does not agree with their lifestyle and argues with them daily. 
+
+Jheng's great wish would be for ToaPower, a mystical ability to become a master of Toaplan classics like Daisenpuu. Has the ability to 2-ALL DDPCV. 
 
