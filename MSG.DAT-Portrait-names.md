@@ -1,6 +1,15 @@
-Some what confusing, the values change as the game goes on. Sticking the ones I see the most cmmon.
+Some what confusing, the values change as the game goes on. Sticking the ones I see the most common.
 
 ***
+# Stage 4A
+| IMAGE | SYNTAX |
+| ------ | -------------- |
+|![face_st04a_an](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04a/face_st04a_an.png)|`15;2;-1;-1;-1;-1`,`17;2;2`|
+|![face_st04a_no](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04a/face_st04a_no.png)|`17;2;2`|
+|![face_st04a_sw](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04a/face_st04a_sw.png) |`17;2;8`|
+|![face_st04a_n2](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04a/face_st04a_n2.png) |`17;2;3`|
+|![face_st04a_ls](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04a/face_st04a_ls.png) |`17;2;-2`|
+
 
 # Reimu / Baf
 | IMAGE | SYNTAX |
