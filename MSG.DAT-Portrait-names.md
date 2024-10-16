@@ -10,6 +10,16 @@ Some what confusing, the values change as the game goes on. Sticking the ones I 
 |![face_st04a_n2](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04a/face_st04a_n2.png) |`17;2;3`|
 |![face_st04a_ls](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04a/face_st04a_ls.png) |`17;2;-2`|
 
+# Stage 4B
+| IMAGE | SYNTAX |
+| ------ | -------------- |
+|![face_st04b_an](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04b/face_st04b_an.png)|`17;2;6`,`15;2;-1;-1;-1;-1`|
+|![face_st04b_no](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04b/face_st04b_no.png)|`17;1;6`|
+|![face_st04b_n2](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04b/face_st04b_n2.png)|`17;2;3`|
+|![face_st04b_pr](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04b/face_st04b_pr.png)|`17;2;8`|
+|![face_st04b_sw](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04b/face_st04b_sw.png)|`17;2;7`|
+|![face_st04b_ls](https://github.com/ratikalXIV/truss8-plazalabel/blob/main/th08-dat/data/face/st04b/face_st04b_ls.png)|`17;2;-2`|
+
 
 # Reimu / Baf
 | IMAGE | SYNTAX |
