@@ -87,6 +87,13 @@ The unlikely duo of CPS and Jheng, the ESL bros. While they never interacted muc
 
 **CPS** is a funnily voiced milking veteran. He is extremely jacked, wears sunglasses, and is only using 1% of his power. Magic Spark is 2% power. Being a veteran milker, he is more soft-spoken yet efficient. His broken English would translate into text. Plays "easy" shmups and games for "social credit", therefore caring about his reputation. (we will need to find more CPS quotes, help me Wabby). His great wish would be to get more even more milk/attention from his peers AND/OR get a translation of his favorite game Tokimeki Memorial. CPS: Chumslash until the boss. I need to kill that thing. The children will happy
 
+Quotes:
+
+- time for shmup vacation
+- uaaah dats so tight
+- cursed run
+- 
+
 
 
 **Jheng** is a young novice milker, following CPS to learn from the master. He is constantly speaking in large walls (that may be hard to put into the game with a limit of 4 `16;` lines). He repeats the phrases "in general", "honestly", "sorry" and "toapower". Very excitable and means well, but will babble on about random things when given the opprotunity. Has a rivalry with Shar and Animegirl. He really does not agree with their lifestyle and argues with them daily. 
